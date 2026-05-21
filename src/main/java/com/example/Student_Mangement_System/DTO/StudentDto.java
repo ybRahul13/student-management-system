@@ -3,7 +3,7 @@ package com.example.Student_Mangement_System.DTO;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
-
+// dto
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
